@@ -1,0 +1,146 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║              📥 CODE DOWNLOAD FEATURE - ADDED! ✅                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+## 🎉 NEW FEATURE: Download Your Code
+
+You can now download the complete source code of your Nexus Picks app as a ZIP file!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### 📍 WHERE TO FIND IT
+
+**Option 1: Admin Panel** (Recommended)
+1. Go to: /admin-panel
+2. Login with password: Anvesh@09
+3. Look at the top-right header
+4. Click "Download Code" button (between "Add Product" and "Logout")
+
+**Option 2: Homepage Footer**
+1. Go to your homepage
+2. Scroll to the bottom footer
+3. Click "Download Code" link (next to the copyright text)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### 📦 WHAT'S INCLUDED IN THE ZIP
+
+The downloaded ZIP file contains:
+
+✅ All source code files
+  - /app/page.js (Main store page)
+  - /app/admin-panel/page.js (Admin panel)
+  - /app/layout.js (Layout configuration)
+  - /app/globals.css (Styles)
+  - /app/api/download-code/route.js (Download API)
+
+✅ Components
+  - /components/ui/* (All shadcn/ui components)
+
+✅ Libraries
+  - /lib/supabase.js (Supabase client)
+  - /lib/utils.js (Utility functions)
+
+✅ Configuration files
+  - package.json (Dependencies)
+  - tailwind.config.js (Tailwind setup)
+  - postcss.config.js (PostCSS setup)
+  - .env (Environment variables)
+
+✅ Documentation
+  - README.md (Full guide)
+  - QUICKSTART.txt (Quick start guide)
+
+❌ EXCLUDED (to keep file size small):
+  - node_modules/ (install with: yarn install)
+  - .next/ (build cache)
+  - .git/ (version control)
+  - logs and temporary files
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### 💻 HOW TO USE THE DOWNLOADED CODE
+
+1. **Extract the ZIP file**
+   ```bash
+   unzip nexus-picks-code-2025-12-31.zip -d nexus-picks
+   cd nexus-picks
+   ```
+
+2. **Install dependencies**
+   ```bash
+   yarn install
+   ```
+
+3. **Update environment variables** (if needed)
+   Edit `.env` file with your credentials
+
+4. **Run the development server**
+   ```bash
+   yarn dev
+   ```
+
+5. **Your app will be running at:**
+   http://localhost:3000
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### 🚀 DEPLOYMENT OPTIONS
+
+**Deploy to Vercel:**
+1. Push code to GitHub
+2. Go to vercel.com
+3. Import your repository
+4. Add environment variables
+5. Deploy!
+
+**Deploy to Netlify:**
+1. Push code to GitHub
+2. Go to netlify.com
+3. Import your repository
+4. Add environment variables
+5. Deploy!
+
+**Deploy to your own server:**
+1. Build the production version:
+   ```bash
+   yarn build
+   yarn start
+   ```
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### ⚙️ TECHNICAL DETAILS
+
+**API Endpoint:** `/api/download-code`
+- Method: GET
+- Returns: ZIP file (typically 100-150KB)
+- Filename format: `nexus-picks-code-YYYY-MM-DD.zip`
+
+**Features:**
+- Automatic exclusion of unnecessary files
+- Optimized file size
+- Preserves all source code and configuration
+- Downloads directly to your computer
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### 📝 NOTES
+
+- The download includes your .env file with credentials
+- Keep your downloaded code secure
+- You can modify and customize the code as needed
+- The code is production-ready
+- All features are included and working
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+### 🎯 QUICK ACCESS
+
+**Homepage Footer:**
+Look for: "Download Code" link at the bottom
+
+**Admin Panel Header:**
+Look for: "Download Code" button (icon: ⬇️)
+
+Now you have full control of your code! 💪✨
